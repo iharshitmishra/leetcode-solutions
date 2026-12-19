@@ -1,10 +1,9 @@
 class Solution {
 public:
     bool isPowerOfTwo(int n) {
-        for(int i = 0 ; i<=31 ; i++){
-          long long den = (1LL<<i);
-            if( (n == den) )return 1;
-           
+        for(int i = 0 ; i<=30 ; i++){
+         int ans = pow(2,i);
+         if(n == ans ) return true;
         }
         return 0;
     }
